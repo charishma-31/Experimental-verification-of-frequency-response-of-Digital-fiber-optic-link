@@ -71,7 +71,9 @@ Fiber optic links can be used for transmission of both digital and analog signal
 ---
 
 ## TABULATION
-<img width="1080" height="1094" alt="image" src="https://github.com/user-attachments/assets/36060eaa-7868-4c5d-a9ac-61b6ed6a2dba" />
+
+<img width="1280" height="896" alt="WhatsApp Image 2026-12-12 at 7 31 29 PM" src="https://github.com/user-attachments/assets/c910dee2-69bf-41c3-a9c6-0b46b171e02b" />
+
 
 
 ## MODEL GRAPH
